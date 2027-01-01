@@ -7,7 +7,7 @@
 <p align="center">A Dynamic Island for your Mac: music, files, calendar and translation, right in the notch.</p>
 
 <p align="center">
-  <img src="screenshots/player.png" width="460" alt="The open island showing the player">
+  <img src="screenshots/player.png" width="500" alt="The open island showing the player">
 </p>
 
 **[Download Perch.dmg](Perch.dmg)** · macOS 14 or later · Apple silicon
@@ -41,7 +41,7 @@ Perch can press YouTube's like button for you, so you never have to switch windo
 4. Click the **thumbs-up** on the left. It turns white when the video is liked.
 5. Click it again to remove the like.
 
-<img src="screenshots/player.png" width="460" alt="The thumbs-up button is at the bottom left of the player">
+<img src="screenshots/player.png" width="500" alt="The thumbs-up button is at the bottom left of the player">
 
 ### If it doesn't work
 
@@ -56,16 +56,23 @@ Perch can press YouTube's like button for you, so you never have to switch windo
 
 While something plays, the closed island shows its artwork and sound bars.
 
-<img src="screenshots/notch.png" width="280" alt="The closed island with artwork and sound bars">
+<img src="screenshots/notch.png" width="265" alt="The closed island with artwork and sound bars">
 
 Open the island to pause, skip, or click the progress bar to seek. For music that isn't a YouTube video, the **star**
 saves the track's link to your File Tray. The **share** button sends the link by AirDrop.
 
 Turn **Live Activity** off in Settings to keep the notch plain until you point at it.
 
+## AirPods
+
+When your AirPods or other Bluetooth headphones connect, the notch shows them and their battery for a few seconds.
+This appears even with **Live Activity** turned off.
+
+<img src="screenshots/airpods.png" width="324" alt="The AirPods notice with the device name and a battery ring">
+
 ## File Tray
 
-<img src="screenshots/tray.png" width="460" alt="The File Tray with a text file, a folder and the AirDrop tile">
+<img src="screenshots/tray.png" width="500" alt="The File Tray with a text file, a folder and the AirDrop tile">
 
 - Drag files onto the notch to keep them at hand, and drag them out whenever you need them.
 - Drag one file onto another to make a folder.
@@ -76,20 +83,20 @@ Perch keeps copies, so your original files stay where they are.
 
 ## Calendar
 
-<img src="screenshots/calendar.png" width="460" alt="The calendar with a large day number and the month">
+<img src="screenshots/calendar.png" width="500" alt="The calendar with a large day number and the month">
 
 Click **Allow calendar access** once. Then click any day to see its events, or click the big number to open Calendar.
 
 ## Translate
 
-<img src="screenshots/translate.png" width="460" alt="Translating an English sentence into Spanish">
+<img src="screenshots/translate.png" width="500" alt="Translating an English sentence into Spanish">
 
 English, Chinese, Spanish and Russian. Pick a language, type or paste your text and press **Return**.
 The first time, macOS asks you to download the languages. Requires macOS 15 or later.
 
 ## Settings
 
-<img src="screenshots/settings.png" width="460" alt="The settings switches">
+<img src="screenshots/settings.png" width="500" alt="The settings switches">
 
 | Switch | What it does |
 |---|---|
@@ -101,7 +108,7 @@ The first time, macOS asks you to download the languages. Requires macOS 15 or l
 
 ## Updates
 
-<img src="screenshots/updates.png" width="460" alt="The Updates tab">
+<img src="screenshots/updates.png" width="500" alt="The Updates tab">
 
 Open the **down-arrow** tab. When a new version is out, click **Install** and Perch restarts with it.
 Only updates signed by the developer are accepted. macOS may ask for permissions again afterwards.
