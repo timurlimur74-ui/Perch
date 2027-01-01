@@ -70,6 +70,19 @@ This appears even with **Live Activity** turned off.
 
 <img src="screenshots/airpods.png" width="324" alt="The AirPods notice with the device name and a battery ring">
 
+## Live activities
+
+The closed notch also tells you what your Mac is doing:
+
+<img src="screenshots/activities.png" width="600" alt="Live activities for AirPods, battery, volume, brightness, keyboard, calendar, File Tray, updates and unlocking">
+
+- **Battery:** plugging in, and reaching 100%.
+- **Volume and brightness:** when you change them.
+- **Keyboard or mouse:** when one connects over Bluetooth.
+- **Calendar:** a countdown from 10 minutes before an event. Needs calendar access.
+- **File Tray:** how many items it holds, after you drop files in.
+- **Updates and unlocking:** when a new Perch is out, and when you unlock your Mac.
+
 ## File Tray
 
 <img src="screenshots/tray.png" width="500" alt="The File Tray with a text file, a folder and the AirDrop tile">
