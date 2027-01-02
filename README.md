@@ -61,18 +61,17 @@ While something plays, the closed notch widens to show its artwork and sound bar
 Open the island to pause, skip, or click the progress bar to seek. For music that isn't a YouTube video, the **star**
 saves the track's link to your File Tray. The **share** button sends the link by AirDrop.
 
-Turn **Live Activity** off in Settings to keep the notch plain until you point at it.
+Turn **Music** off in Settings to keep the notch plain until you point at it.
 
 ## AirPods
 
 When your AirPods or other Bluetooth headphones connect, a capsule drops out of the notch with their name and battery for a few seconds.
-This appears even with **Live Activity** turned off.
 
 <img src="screenshots/airpods.png" width="300" alt="The AirPods notice with the device name and a battery ring">
 
 ## Live activities
 
-A small capsule drops out of the notch to tell you what your Mac is doing:
+A small capsule drops out of the notch to tell you what your Mac is doing. Each has its own switch in Settings:
 
 <img src="screenshots/activities.png" width="600" alt="Live activities for AirPods, battery, volume, brightness, keyboard, calendar, File Tray, updates and unlocking">
 
@@ -113,7 +112,7 @@ The first time, macOS asks you to download the languages. Requires macOS 15 or l
 
 | Switch | What it does |
 |---|---|
-| Live Activity | Shows what's playing beside the closed notch |
+| Live activities | One switch each for music, AirPods, charging, full battery, volume, brightness, keyboard and mouse, calendar, File Tray, updates and unlock |
 | Girl Mode :) | Adds a little bow to the open island |
 | Hide from Dock | Removes the Dock icon. The menu bar icon stays |
 | Keep Awake | Stops the display from sleeping |
