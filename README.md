@@ -56,7 +56,7 @@ Perch can press YouTube's like button for you, so you never have to switch windo
 
 While something plays, the closed notch widens to show its artwork and sound bars.
 
-<img src="screenshots/notch.png" width="179" alt="The closed island with artwork and sound bars">
+<img src="screenshots/notch.png" width="265" alt="The closed island with artwork and sound bars">
 
 Open the island to pause, skip, or click the progress bar to seek. For music that isn't a YouTube video, the **star**
 saves the track's link to your File Tray. The **share** button sends the link by AirDrop.
@@ -68,7 +68,7 @@ Turn **Live Activity** off in Settings to keep the notch plain until you point a
 When your AirPods or other Bluetooth headphones connect, a capsule drops out of the notch with their name and battery for a few seconds.
 This appears even with **Live Activity** turned off.
 
-<img src="screenshots/airpods.png" width="324" alt="The AirPods notice with the device name and a battery ring">
+<img src="screenshots/airpods.png" width="300" alt="The AirPods notice with the device name and a battery ring">
 
 ## Live activities
 
