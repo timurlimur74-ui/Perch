@@ -54,25 +54,25 @@ Perch can press YouTube's like button for you, so you never have to switch windo
 
 ## Now Playing
 
-While something plays, a small tab drops below the notch with its artwork and sound bars.
+While something plays, the closed notch widens to show its artwork and sound bars.
 
-<img src="screenshots/notch.png" width="247" alt="The tab below the notch with artwork and sound bars">
+<img src="screenshots/notch.png" width="179" alt="The closed island with artwork and sound bars">
 
 Open the island to pause, skip, or click the progress bar to seek. For music that isn't a YouTube video, the **star**
 saves the track's link to your File Tray. The **share** button sends the link by AirDrop.
 
-Turn **Live Activity** off in Settings to stop the music tab showing.
+Turn **Live Activity** off in Settings to keep the notch plain until you point at it.
 
 ## AirPods
 
-When your AirPods or other Bluetooth headphones connect, the notch shows them and their battery for a few seconds.
+When your AirPods or other Bluetooth headphones connect, a capsule drops out of the notch with their name and battery for a few seconds.
 This appears even with **Live Activity** turned off.
 
 <img src="screenshots/airpods.png" width="324" alt="The AirPods notice with the device name and a battery ring">
 
 ## Live activities
 
-A small tab drops below the notch to tell you what your Mac is doing:
+A small capsule drops out of the notch to tell you what your Mac is doing:
 
 <img src="screenshots/activities.png" width="600" alt="Live activities for AirPods, battery, volume, brightness, keyboard, calendar, File Tray, updates and unlocking">
 
